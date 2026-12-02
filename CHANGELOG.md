@@ -1,3 +1,17 @@
+## 3.2.9 (2026-12-02)
+
+### Dependency updates
+
+- update plugin org.openapi.generator to v7.28.0 (#27) ([a295b](https://github.com/tomasbjerre/bitbucket-cloud-java-rest-api/commit/a295b59f6ef5b8c) renovate[bot])  
+- update dependency gradle to v9.9.3 (#26) ([23559](https://github.com/tomasbjerre/bitbucket-cloud-java-rest-api/commit/23559d9e79004a3) renovate[bot])  
+- update dependency io.swagger:swagger-annotations to v1.6.17 (#25) ([a5ab0](https://github.com/tomasbjerre/bitbucket-cloud-java-rest-api/commit/a5ab05b4f46271d) renovate[bot])  
+- update dependency gradle to v9.9.2 (#24) ([58ed5](https://github.com/tomasbjerre/bitbucket-cloud-java-rest-api/commit/58ed5f3c4fde2aa) renovate[bot])  
+- update dependency tools.jackson.jaxrs:jackson-jaxrs-json-provider to v3.3.0 (#23) ([70312](https://github.com/tomasbjerre/bitbucket-cloud-java-rest-api/commit/703124c1060d866) renovate[bot])  
+- update dependency gradle to v9.9.1 (#22) ([acab4](https://github.com/tomasbjerre/bitbucket-cloud-java-rest-api/commit/acab41c1ccbf1d1) renovate[bot])  
+- update plugin org.openapi.generator to v7.27.0 (#21) ([0753e](https://github.com/tomasbjerre/bitbucket-cloud-java-rest-api/commit/0753eaea0971fa4) renovate[bot])  
+- update dependency gradle to v9.9.0 (#20) ([d6062](https://github.com/tomasbjerre/bitbucket-cloud-java-rest-api/commit/d6062512e92ddce) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-jar to v2.4.5 (#19) ([6fe21](https://github.com/tomasbjerre/bitbucket-cloud-java-rest-api/commit/6fe2160a102ff66) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-jar to v2.4.5 (#19) ([f5000](https://github.com/tomasbjerre/bitbucket-cloud-java-rest-api/commit/f5000747d088e08) renovate[bot])  
 ## 3.2.8 (2026-10-30)
 
 ### Dependency updates
